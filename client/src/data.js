@@ -1,8 +1,117 @@
-export const products=[
-{id:'aurel',name:'AUREL — The First Light',category:'For Him',description:'A luminous opening of citrus and spice settles into a confident, warm signature. Made for beginnings that deserve to be remembered.',price:1499,compareAt:1999,size:'100 ml',badge:'BESTSELLER',image:'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85',notes:{top:'Bergamot · Pink Pepper',heart:'Lavender · Geranium',base:'Cedarwood · Amber'}},
-{id:'noor',name:'NOOR — A Soft Reverie',category:'For Her',description:'A delicate floral embrace with a gentle sweetness, like golden sunlight resting on a quiet afternoon.',price:1399,compareAt:1799,size:'100 ml',badge:'NEW ARRIVAL',image:'https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85',notes:{top:'Pear · Mandarin',heart:'Jasmine · Rose',base:'Vanilla · White Musk'}},
-{id:'oudh',name:'OUDH — The Untold Story',category:'Unisex',description:'Deep woods, precious resin and a trace of spice create a fragrance with a timeless, quietly magnetic character.',price:1899,compareAt:2399,size:'100 ml',badge:'SIGNATURE',image:'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85',notes:{top:'Saffron · Cardamom',heart:'Oud · Rose',base:'Patchouli · Amber'}},
-{id:'mehr',name:'MEHR — Golden Hour',category:'For Her',description:'Bright petals meet creamy woods in an inviting scent that feels like a beautiful memory in the making.',price:1299,compareAt:1699,size:'100 ml',badge:'EVERYDAY LUXE',image:'https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=900&q=85',notes:{top:'Peach · Bergamot',heart:'Freesia · Ylang-Ylang',base:'Sandalwood · Musk'}},
-{id:'saaya',name:'SAAYA — Beyond the Hour',category:'Unisex',description:'A fresh aromatic beginning gives way to earthy vetiver and soft musk: effortless, modern and memorable.',price:1599,compareAt:1999,size:'100 ml',badge:'FAVOURITE',image:'https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=900&q=85',notes:{top:'Lemon · Marine Accord',heart:'Sage · Iris',base:'Vetiver · Musk'}},
-{id:'mizaan',name:'MIZAAN — The Quiet Ritual',category:'Attar',description:'An intimate interpretation of traditional perfumery, balancing warm woods with an enveloping amber finish.',price:899,compareAt:1199,size:'12 ml',badge:'HERITAGE',image:'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85',notes:{top:'Saffron',heart:'Rose · Oud',base:'Musk · Sandalwood'}}];
-export const formatPrice=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(n);
+
+export const products = [
+  {
+    id: "blue",
+    name: "BLUE — Wear the Depth of Blue",
+    category: "Unisex", //For Him, For Her, Unisex, Attar
+    tagline: "Wear the depth of blue",
+
+    description:
+      "Discover the essence of Blue, a bold and sophisticated fragrance that captures the spirit of confidence, freedom and modern elegance. It opens with an invigorating burst of Bergamot, Grapefruit and refreshing Citrus Notes, creating a crisp and energetic first impression.\n\nAs the fragrance develops, the heart reveals an intriguing blend of Cardamom, Olibanum, Spices, Pepper and Hedione, adding a warm, aromatic and subtly spicy character. Finally, the rich and refined notes of Cedar and Vetiver create a smooth, earthy and woody finish that leaves a lasting impression.\n\nBlue is crafted for those who embrace confidence and individuality. Its versatile character makes it an ideal choice for daytime wear, casual occasions and formal settings.",
+
+    character: "Modern • Bold • Fresh • Sophisticated",
+    bestFor: "Daytime, Casual & Formal Wear",
+    vibe: "Energetic, Bold & Stylish",
+
+    notes: {
+      top: "Bergamot · Grapefruit · Citrus Notes",
+      heart: "Cardamom · Olibanum · Spices · Pepper · Hedione",
+      base: "Cedar · Vetiver",
+    },
+
+    price: 2999, // Update with actual price
+    compareAt: 4999, // Update with original price
+    size: "6 ml",
+    badge: "BESTSELLER",
+    image: "/images/products/Product_1_Blue/1.jpg",
+    images: ["/images/products/Product_1_Blue/1.jpg", "/images/products/Product_1_Blue/2.jpg", "/images/products/Product_1_Blue/3.jpg", "/images/products/Product_1_Blue/4.jpg", "/images/products/Product_1_Blue/5.jpg"],
+  },
+
+  {
+    id: "lovely",
+    name: "LOVELY — Fragrance That Feels Like Affection",
+    category: "Unisex", //For Him, For Her, Unisex, Attar
+    tagline: "Fragrance that feels like affection",
+
+    description:
+      "Discover the charm of Lovely, a graceful fragrance that beautifully blends sparkling citrus freshness with delicate florals and soft sweetness. It opens with the refreshing zest of Mandarin and Bergamot, creating a bright and uplifting first impression.As the fragrance unfolds, an enchanting heart of Rosewood, Lavender, Apple Martini, Paperwhites and Orchids adds a beautiful combination of floral elegance, fruity freshness and subtle sweetness. Finally, the warm and sophisticated notes of Patchouli, Cedarwood and White Amber create a smooth, comforting finish that lingers beautifully.\n\nLovely is designed for those who appreciate elegance, softness and effortless charm. Its balanced composition makes it a perfect companion for everyday wear and casual outings, leaving behind a graceful and memorable impression.",
+
+    character: "Floral • Sweet • Fresh • Elegant",
+    bestFor: "Daily Wear, Casual Outings",
+    vibe: "Classy, Soft & Attractive",
+
+    notes: {
+      top: "Mandarin · Bergamot",
+      heart: "Rosewood · Lavender · Apple Martini · Paperwhites · Orchids",
+      base: "Patchouli · Cedarwood · White Amber",
+    },
+
+    price: 2999, // Update with actual price
+    compareAt: 4999, // Update with original price
+    size: "6 ml",
+    badge: "BESTSELLER",
+    image: "/images/products/Product_2_Lovely/1.jpg",
+    images: ["/images/products/Product_2_Lovely/1.jpg", "/images/products/Product_2_Lovely/2.jpg", "/images/products/Product_2_Lovely/3.jpg", "/images/products/Product_2_Lovely/4.jpg"],
+  },
+
+  {
+    id: "sweet-dreams",
+    name: "SWEET DREAMS — The Scent of Serene Night",
+    category: "Unisex", //For Him, For Her, Unisex, Attar
+    tagline: "The scent of serene night",
+
+    description:
+      "Step into a world of warmth and indulgence with Sweet Dreams, a comforting fragrance that beautifully blends fruity sweetness with rich, creamy warmth. It opens with a delightful combination of Peach, Bergamot, Raspberry and Black Currant, creating a juicy, fruity and refreshing first impression.\n\nAs the fragrance unfolds, the heart reveals the irresistible sweetness of Caramel paired with the delicate floral touch of Rose, adding depth and a smooth, indulgent character. Finally, the warm and sensual blend of Tonka Bean, Amber, Musk and Sandalwood creates a creamy, velvety finish that surrounds you with lasting comfort.\n\nSweet Dreams is crafted for those who love warm, sweet and soothing fragrances. Its rich and comforting character makes it a perfect choice for evening wear and special occasions, leaving behind a soft and unforgettable impression.",
+
+    character: "Warm • Creamy • Sweet • Comforting",
+    bestFor: "Night Wear, Special Occasions",
+    vibe: "Sweet, Cozy & Dreamy",
+
+    notes: {
+      top: "Peach · Bergamot · Raspberry · Black Currant",
+      heart: "Caramel · Rose",
+      base: "Tonka Bean · Amber · Musk · Sandalwood",
+    },
+
+    price: 2999, // Update with actual price
+    compareAt: 4999, // Update with original price
+    size: "6 ml",
+    badge: "BESTSELLER",
+    image: "/images/products/Product_3_Sweet_Dreams/1.jpg",
+    images: ["/images/products/Product_3_Sweet_Dreams/1.jpg", "/images/products/Product_3_Sweet_Dreams/2.jpg", "/images/products/Product_3_Sweet_Dreams/3.jpg", "/images/products/Product_3_Sweet_Dreams/4.jpg"],
+  },
+
+  {
+    id: "cool-water",
+    name: "COOL WATER — Ocean of Freshness",
+    category: "Unisex", //For Him, For Her, Unisex, Attar
+    tagline: "Ocean of freshness in every drop",
+
+    description:
+      "Experience the refreshing essence of cool ocean waves with Cool Water by Rasaye. A captivating aquatic fragrance that brings together crisp freshness, aromatic herbs and delicate floral accords to create a scent that feels clean, energetic and revitalizing.\n\nThe fragrance opens with an invigorating combination of Mint and Sea Water, delivering an immediate sensation of coolness and freshness. As it develops, the aromatic character of Rosemary and Lavender blends beautifully with the delicate floral touches of Jasmine, Neroli and Geranium, creating a refreshing yet balanced fragrance experience.\n\nAs the fragrance settles, Oakmoss, Musk and Sandalwood form a smooth and comforting base, adding depth and a lasting impression to its fresh aquatic character.\n\nPerfect for those who appreciate clean, refreshing and energetic fragrances, Cool Water is an ideal companion for everyday wear. Whether you're heading to the office, enjoying a summer day or stepping out casually, its refreshing character keeps you feeling fresh and confident.",
+
+    character: "Fresh • Aquatic • Aromatic • Clean",
+    bestFor: "Daily Wear, Summer & Office",
+    vibe: "Fresh, Masculine, Confident & Revitalizing",
+
+    notes: {
+      top: "Mint · Sea Water",
+      heart: "Rosemary · Lavender · Jasmine · Neroli · Geranium",
+      base: "Oakmoss · Musk · Sandalwood",
+    },
+
+    price: 2999, // Update with actual price
+    compareAt: 4999, // Update with original price
+    size: "6 ml",
+    badge: "BESTSELLER",
+    image: "/images/products/Product_4_Cool_Water/1.jpg",
+    images: ["/images/products/Product_4_Cool_Water/1.jpg", "/images/products/Product_4_Cool_Water/2.jpg", "/images/products/Product_4_Cool_Water/3.jpg", "/images/products/Product_4_Cool_Water/4.jpg"],
+  },
+];
+
+export const formatPrice = (n) =>
+  new Intl.NumberFormat("en-IN", {
+    style: "currency",
+    currency: "INR",
+    maximumFractionDigits: 0,
+  }).format(n);

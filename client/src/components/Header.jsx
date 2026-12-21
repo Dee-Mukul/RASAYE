@@ -62,7 +62,7 @@ export default function Header() {
             <NavLink to="/contact">Contact</NavLink>
           </nav>
           <Link to="/" className="brand-lockup">
-            <img src="/images/rasaye-logo.jpeg" alt="RASAYE logo" />
+            <img src="/images/rasaye-logo.png" alt="RASAYE logo" />
             <span>RASAYE</span>
           </Link>
           <Link
