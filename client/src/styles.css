@@ -1416,3 +1416,134 @@ __________________________
     height: 30px;
   }
 }
+
+
+/* =========================================
+   RASAYE SOCIAL MEDIA ICONS
+========================================= */
+
+/* FOOTER SOCIAL MEDIA */
+
+.footer-social {
+  margin-top: 25px;
+}
+
+.footer-social h4 {
+  margin-bottom: 13px;
+}
+
+.footer-social .social-icons {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.footer-social .social-icons a {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(217, 185, 139, 0.45);
+  border-radius: 50%;
+
+  color: #FDECD8;
+  background: transparent;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.footer-social .social-icons a:hover {
+  background: #D9B98B;
+  color: #2B1C30;
+  border-color: #D9B98B;
+  transform: translateY(-4px);
+}
+
+
+/* CONTACT PAGE SOCIAL MEDIA */
+
+/* .contact-social {
+  margin-top: 38px;
+}
+
+.contact-social h3 {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  color: #35233B;
+  margin: 0 0 12px;
+}
+
+.contact-social p {
+  font-size: 11px;
+  line-height: 1.8;
+  color: #786D79;
+  max-width: 320px;
+  margin-bottom: 17px;
+}
+
+.contact-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-social-icons a {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #B99A70;
+  border-radius: 50%;
+
+  color: #35233B;
+  background: transparent;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.contact-social-icons a:hover {
+  background: #35233B;
+  color: #FCF3D6;
+  border-color: #35233B;
+  transform: translateY(-4px);
+} */
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 620px) {
+  .footer-social {
+    margin-top: 20px;
+  }
+
+  .footer-social .social-icons {
+    gap: 8px;
+  }
+
+  .footer-social .social-icons a {
+    width: 32px;
+    height: 32px;
+  }
+
+  .contact-social {
+    margin-top: 30px;
+  }
+
+  .contact-social-icons {
+    gap: 10px;
+  }
+}

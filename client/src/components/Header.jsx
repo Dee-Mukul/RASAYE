@@ -32,7 +32,7 @@ export default function Header() {
   }, []);
   return (
     <>
-      <div className="promo">
+      {/* <div className="promo">
         <div className="ticker">
           <span>
             ✦ A LITTLE LUXURY, A LASTING MEMORY &nbsp; · &nbsp; ENJOY 15% OFF
@@ -45,7 +45,7 @@ export default function Header() {
             SHIPPING ON ORDERS ABOVE ₹999 &nbsp; · &nbsp;
           </span>
         </div>
-      </div>
+      </div> */}
       <header className={`site-header ${visible ? "is-visible" : "is-hidden"}`}>
         <div className="header-inner">
           <button

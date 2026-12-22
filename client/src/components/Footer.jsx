@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import SocialLinks from "./SocialLinks";
 export default function Footer() {
   return (
     <footer className="footer">
@@ -29,6 +30,10 @@ export default function Footer() {
           “A fragrance is a memory
           <br />
           you can wear.”
+          <div className="footer-social">
+              <h4>FOLLOW RASAYE</h4>
+              <SocialLinks className="social-icons" />
+          </div>
         </div>
       </div>
       <div className="footer-bottom">
