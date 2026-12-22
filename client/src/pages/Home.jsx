@@ -99,7 +99,7 @@ export default function Home() {
       <section className="craft-section section-pad">
         <div className="craft-photo">
           <img
-            src="/images/products/Product_4_Cool_Water/1.jpg"
+            src="/public/images/products/all_products.jpg"
             alt="Perfume and botanical ingredients"
           />
         </div>

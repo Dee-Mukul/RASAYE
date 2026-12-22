@@ -187,9 +187,9 @@ button {
 .hero-image {
   position: absolute;
   inset: 0;
-  background-image: url("/public/images/products/Product_1_Blue/Carousel_HeroSection.jpg");
+  background-image: url("/public/images/Logo/Background_HeroSection.jpg");
   background-size: cover;
-  background-position: center 48%;
+  background-position: center 40%;
   opacity: 0.62;
   transform: scale(1.02);
 }
@@ -626,7 +626,7 @@ button {
 .about-hero-image {
   position: absolute;
   inset: 0;
-  background: url("/public/images/products/Product_1_Blue/Carousel_HeroSection.jpg")
+  background: url("/public/images/Logo/Background_HeroSection.jpg")
     center/cover;
     background-repeat: no-repeat;
   opacity: 0.42;
